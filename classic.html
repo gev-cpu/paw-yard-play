@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#324c3a"><title>爪印小院 · 宠物养成</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="seasons.css"><link rel="stylesheet" href="adventure.css">
+<body>
+<main id="yard">
+  <section class="scene" id="scene" aria-label="四季庭院">
+    <button class="yard-title" data-cmd="yard" aria-label="四季庭院，打开小院手账"><small>我的家园</small><strong>四季庭院</strong><span id="date-badge"></span></button>
+    <div class="scene-tools">
+      <button id="mapbtn" aria-pressed="false">显示地点</button>
+      <button id="tools-toggle" aria-expanded="false" aria-controls="tool-menu" hidden>工具</button>
+      <div id="tool-menu" hidden>
+        <button id="movebtn" aria-pressed="false" hidden>移动宠物</button>
+        <button id="cleanupbtn" data-cmd="cleanup" hidden>清洁工具</button>
+        <button data-cmd="build" id="buildbtn">布置小院</button>
+        <button data-cmd="patch">菜园厨房</button>
+      </div>
+      <button id="cleanup-batch" data-cmd="scoop" hidden></button>
+    </div>
+    <div id="garden-edge" hidden></div><div id="theme-art" aria-hidden="true"></div>
+    <div id="climate" aria-hidden="true"></div>
+    <div id="weather"></div><div id="neststatus" role="status"></div><div id="spots"></div><div id="foodbowls" role="group" aria-label="食物廊的三个食碗" hidden></div>
+    <button id="today-visit" data-cmd="daily" hidden></button>
+    <div id="furnishings"></div><div id="draft-layer"></div>
+    <section id="layout-tools" hidden aria-label="摆放家具">
+      <div id="build-tip" role="status"></div>
+      <div><button id="cancel-prop">取消</button><button id="rotate-prop">旋转</button><button id="pack-prop">收起</button><button id="accept-prop" class="primary">放好</button></div>
+    </section>
+    <div id="litter" role="group" aria-label="待清理的便便" hidden></div><button class="tub-target" data-cmd="tub" id="tub-target" hidden>进澡盆</button>
+    <div id="yardtoy" hidden aria-hidden="true"></div><div id="actors"></div><div id="effect" aria-hidden="true"></div><div id="coin-rewards" aria-hidden="true"></div><div id="message" role="status"></div>
+    <button id="clinic-alert" hidden></button>
+    <section class="yard-tray" id="pantry" aria-label="背包" hidden>
+      <div class="line"><strong>背包</strong><button id="bagshop" data-cmd="shop-food">去商店</button><button id="resetitem" hidden>重选</button><button id="putaway" aria-label="收起背包">收起</button></div>
+      <div class="bag-tabs"><button data-cmd="bag-food">食物</button><button data-cmd="bag-toys">玩具</button><button data-cmd="bag-medicine">药品</button></div><p id="baghint" role="status"></p><div id="dishes"></div>
+    </section>
+    <section class="yard-tray" id="bathkit" aria-label="洗澡用具" hidden>
+      <strong id="bathlabel"></strong><button data-tool="soap">肥皂</button><button data-tool="towel">毛巾</button><button id="putbath" aria-label="收起洗澡用具">收起</button>
+    </section>
+  </section>
+  <section class="scene creek" id="creek" aria-label="风铃溪畔" hidden>
+    <button class="yard-title" data-cmd="atlas"><small>换地图　›</small><strong>风铃溪畔</strong></button>
+    <button class="creek-back" id="creek-back" data-cmd="returnyard">回小院</button>
+    <div id="creek-stops" role="group" aria-label="散步地点"></div>
+    <button id="trace" aria-label="查看地上的微光" hidden>✦</button>
+    <button class="creek-gate" data-cmd="returnyard" aria-label="从风铃木门回小院" title="回小院"></button>
+    <div id="creek-pet" class="actor" aria-hidden="true"></div>
+    <div class="creek-notice" id="creek-notice" role="status"></div>
+  </section>
+  <section class="scene clinic" id="clinic" aria-label="风铃宠物医院" hidden>
+    <div class="yard-title"><small id="clinic-day"></small><strong>风铃宠物医院</strong></div>
+    <button class="creek-back" id="clinic-back" data-cmd="home">回小院</button>
+    <button class="clinic-spot reception" data-cmd="pharmacy"><span>挂号购药</span></button>
+    <button class="clinic-spot exam" data-cmd="diagnose"><span>检查急救</span></button>
+    <button class="clinic-spot ward" data-cmd="ward"><span id="ward-label">留观室</span></button>
+    <div id="beds" aria-hidden="true"></div>
+    <div id="clinic-patient"></div>
+    <button class="creek-gate" data-cmd="home" aria-label="从医院回小院"></button>
+    <div id="clinic-notice" class="creek-notice" role="status"></div>
+  </section>
+  <dialog id="dialog" aria-labelledby="dialogtitle"><div class="dialoghead"><h2 id="dialogtitle"></h2><button id="close" aria-label="关闭">×</button></div><div id="dialogbody"></div></dialog>
+</main>
+<script src="pets.js"></script><script src="frames.js"></script><script src="clinic.js"></script><script src="life.js"></script><script src="home.js"></script><script src="farm.js"></script><script src="sound.js"></script><script src="seasons.js"></script><script src="story.js"></script><script src="adventure.js"></script><script src="game.js"></script><script src="move.js"></script></body></html>
