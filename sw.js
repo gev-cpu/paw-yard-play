@@ -1,7 +1,7 @@
 // One self-contained game page. Keep saves in the game's existing localStorage.
 const home = self.registration.scope;
 const prefix = 'paw-yard:' + home + ':';
-const version = '2e225d1520fbc076';
+const version = 'b4715f01e4f95444';
 const current = prefix + version;
 const index = new URL('index.html', home).href;
 
